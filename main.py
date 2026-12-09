@@ -7,3 +7,5 @@ output.parent.mkdir(parents=True, exist_ok=True)
 output.write_text(ENTRY, encoding="utf-8")
 print(len(ENTRY))
 assert 1 <= len(ENTRY) <= 1000
+
+# Revised once: the 72-hour playbook stands.
